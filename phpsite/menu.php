@@ -6,7 +6,7 @@
 ?>
 <div id="navtoptitle"  class="toptitle">
    <span id="toptitle" class="toptitle">
-       <?php tr('Българският Календар', 'The Bulgarian Calendar', 'Der Bulgarisch Kalender', 'Болгарский Календарь')?>
+       <?php tr('Българският Календар', 'The Bulgarian Calendar', 'Der bulgarische Kalender', 'Болгарский Календарь')?>
    </span>
 <style>
    ul.vmenu {
@@ -87,12 +87,12 @@
 
 </style>
 <ul id="navmenu" class="menu">
-  <li><a sub-menu="sm-intro"   href="#"><?php tr('Начало', 'Home', 'Grundseite', 'Главная страница');?></a></li>
-  <li><a sub-menu="sm-info"    href="#"><?php tr('Информация', 'Information', 'Auskunft', 'Информация');?></a></li>
+  <li><a sub-menu="sm-intro"   href="#"><?php tr('Начало', 'Home', 'Startseite', 'Главная страница');?></a></li>
+  <li><a sub-menu="sm-info"    href="#"><?php tr('Информация', 'Information', 'Informationen', 'Информация');?></a></li>
   <li><a sub-menu="sm-dev"     href="#"><?php tr('За разработчици', 'For Developers', 'Für Entwickler', 'Разработчикам');?></a></li>
   <!-- <li><a sub-menu="sm-forum"   href="<?php echo $DIR_PREFIX;?>forum?lang=<?php echo tr('bg', 'en', 'de', 'ru');?>"><?php tr('Дискусии', 'Forum', 'Diskussionen', 'Форум');?></a></li> -->
   <li><a sub-menu="sm-other"   href="#"><?php tr('Други', 'Other', 'Anderen Themen', 'Другое');?></a></li>
-  <li><a sub-menu="sm-contact" href="#"><?php tr('За нас', 'About us', 'Über uns', 'О нам');?></a></li>
+  <li><a sub-menu="sm-contact" href="#"><?php tr('За нас', 'About us', 'Über uns', 'О нас');?></a></li>
 </ul>
 <ul class="vmenu" id="sm-intro">
   <li>
@@ -106,13 +106,13 @@
   </li>
   <li>
       <a href="<?php echo $DIR_PREFIX;?>index.php?lang=<?php echo tr('bg', 'en', 'de', 'ru');?>#cyrcle-bgkalendar">
-        <?php tr('Кръгов календар', 'Cyrcle calendar', 'Cyrcle Kalender', 'Круговой календарь')?>
+        <?php tr('Кръгов календар', 'Circular calendar', 'Kreisförmiger Kalender', 'Круговой календарь')?>
       </a>
   </li>
 </ul>
 <ul class="vmenu" id="sm-info">
   <li>
-      <a class="header"><?php tr('Информация', 'Information', 'Auskunft', 'Информация')?>
+      <a class="header"><?php tr('Информация', 'Information', 'Informationen', 'Информация')?>
       </a>
   </li>
   <li>
@@ -121,7 +121,12 @@
       </a>
   </li>
   <li>
-      <a href="<?php echo $DIR_PREFIX;?>imennik-<?php tr('bg', 'en', 'de', 'ru');?>.php?lang=<?php tr('bg', 'en', 'de', 'ru');?>">
+      <a href="<?php echo $DIR_PREFIX;?>tochnost.php?lang=<?php tr('bg', 'en', 'de', 'ru');?>">
+        <?php tr('Точност', 'Accuracy', 'Genauigkeit', 'Точность')?>
+      </a>
+  </li>
+  <li>
+      <a href="<?php echo $DIR_PREFIX;?>iztochnici.php?lang=<?php tr('bg', 'en', 'de', 'ru');?>">
         <?php tr('Източници', 'Sources of information', 'Informationsquellen', 'Источники информации')?>
       </a>
   </li>
@@ -149,12 +154,12 @@
 </ul>
 <ul class="vmenu" id="sm-other">
   <li>
-      <a class="header"><?php tr('Други', 'Other', 'Anderen Themen', 'Другое')?>
+      <a class="header"><?php tr('Други', 'Other', 'Sonstiges', 'Другое')?>
       </a>
   </li>
   <li>
       <a href="<?php echo $DIR_PREFIX;?>kupuлuцa-<?php tr('bg', 'en', 'de', 'ru');?>.php?lang=<?php tr('bg', 'en', 'de', 'ru');?>">
-        <?php tr('За българската кирилица', 'About the Bulgarian cyrillic', 'Über das Bulgarische Kyrillisch', 'О болгарской кириллице')?>
+        <?php tr('За българската кирилица', 'About the Bulgarian cyrillic', 'Über die bulgarische Kyrilliza', 'О болгарской кириллице')?>
       </a>
   </li>
   <li>
@@ -167,10 +172,30 @@
         <?php tr('Свали версия за разпечатване 7523/2018', 'Download printable version 7523/2018', 'Druckversion herunterladen 7523/2018', 'Скачать версию для печати 7523/2018')?>
       </a>
   </li>
+  <li>
+      <a href="<?php echo $DIR_PREFIX;?>papercalendar/2020/index.php?lang=<?php tr('bg', 'en', 'de', 'ru');?>">
+        <?php tr('Вземи своя хартиен календар за 7525/2020', 'Obtain a printed version for 7525/2020', 'Holen Sie sich die Version für 7525/2020', 'Получите свою версию для 7525/2020')?>
+      </a>
+  </li>
+  <li>
+      <a href="<?php echo $DIR_PREFIX;?>papercalendar/2021/index.php?lang=<?php tr('bg', 'en', 'de', 'ru');?>">
+        <?php tr('Вземи своя хартиен календар за 7526/2021', 'Obtain a printed version for 7526/2021', 'Holen Sie sich die Version für 7526/2021', 'Получите свою версию для 7526/2021')?>
+      </a>
+  </li>
+  <li>
+      <a href="<?php echo $DIR_PREFIX;?>papercalendar/2022/index.php?lang=<?php tr('bg', 'en', 'de', 'ru');?>">
+        <?php tr('Вземи своя хартиен календар за 7527/2022', 'Obtain a printed version for 7527/2022', 'Holen Sie sich die Version für 7527/2022', 'Получите свою версию для 7527/2022')?>
+      </a>
+  </li>
+  <li>
+      <a href="<?php echo $DIR_PREFIX;?>papercalendar/2023/index.php?lang=<?php tr('bg', 'en', 'de', 'ru');?>">
+        <?php tr('Вземи своя хартиен календар за 7528/2023', 'Obtain a printed version for 7528/2023', 'Holen Sie sich die Version für 7528/2023', 'Получите свою версию для 7528/2023')?>
+      </a>
+  </li>
 </ul>
 <ul class="vmenu" id="sm-contact">
   <li>
-      <a class="header"><?php tr('За нас', 'About us', 'Fur wir', 'Для нас')?>
+      <a class="header"><?php tr('За нас', 'About us', 'Über uns', 'О нас')?>
       </a>
   </li>
   <li>

@@ -75,7 +75,7 @@
 <div class="linkitem" style="position: relative;">
   <a href="http://strannik.bg/storage/tinybrowser/upload/BG_KALENDAR.pdf">
   <img class="titleimg" src="links/BG_KALENDAR-icon.png"/><br/>
-  <?php tr('Българският Календар', 'The Bulgarian Calendar', 'Der Bulgarisch Kalender', 'Болгарский Календарь');?>
+  <?php tr('Българският Календар', 'The Bulgarian Calendar', 'Der bulgarische Kalender', 'Болгарский Календарь');?>
   </a>
   <a class="cache" href="links/BG_KALENDAR.pdf"></a>
 </div>
@@ -83,18 +83,9 @@
 <div class="linkitem">
   <a href="http://historybg.info/%D0%B4%D1%80%D0%B5%D0%B2%D0%B5%D0%BD-%D0%B1%D1%8A%D0%BB%D0%B3%D0%B0%D1%80%D1%81%D0%BA%D0%B8-%D0%BA%D0%B0%D0%BB%D0%B5%D0%BD%D0%B4%D0%B0%D1%80/">
   <img class="titleimg"  src="links/historybg.info.png"/><br/>
-  <?php tr('ДРЕВЕН БЪЛГАРСКИ КАЛЕНДАР', 'ANCIENT BULGARIAN CALENDAR', 'DER ANTIK BULGARISCHER KALENDAR', 'ДРЕВНИЙ БОЛГАРСКИЙ КАЛЕНДАРЬ');?>
+  <?php tr('ДРЕВЕН БЪЛГАРСКИ КАЛЕНДАР', 'ANCIENT BULGARIAN CALENDAR', 'DER ALTBULGARISCHE KALENDER', 'ДРЕВНИЙ БОЛГАРСКИЙ КАЛЕНДАРЬ');?>
   </a>
   <a class="cache" href="links/Dreven-Balgarski-Kalendar-Istoriya-na-Balgarite.pdf"></a>
-</div>
-
-<div class="linkitem">
-<a href="<?php tr('https://bg.wikipedia.org/wiki/%D0%9F%D1%80%D0%B0%D0%B1%D1%8A%D0%BB%D0%B3%D0%B0%D1%80%D1%81%D0%BA%D0%B8_%D0%BA%D0%B0%D0%BB%D0%B5%D0%BD%D0%B4%D0%B0%D1%80',
-                  'https://en.wikipedia.org/wiki/Bulgar_calendar','https://en.wikipedia.org/wiki/Bulgar_calendar',
-                  'https://bg.wikipedia.org/wiki/%D0%9F%D1%80%D0%B0%D0%B1%D1%8A%D0%BB%D0%B3%D0%B0%D1%80%D1%81%D0%BA%D0%B8_%D0%BA%D0%B0%D0%BB%D0%B5%D0%BD%D0%B4%D0%B0%D1%80');?>">
-  <img class="titleimg"  src="images/wikipedia.png"/><br/>
-  <?php tr('Прабългарски календар', 'Bulgar calendar', 'Protobulgaren Kalender', 'Булгарский календарь');?>
-</a>
 </div>
 
 <div class="linkitem">
@@ -106,9 +97,9 @@
 </div>
 
 <div class="linkitem">
-<a href="http://www.bghistory.info/category/%d0%b4%d1%80%d0%b5%d0%b2%d0%bd%d0%b8%d1%82%d0%b5-%d0%b1%d1%8a%d0%bb%d0%b3%d0%b0%d1%80%d0%b8/%d0%b4%d1%80%d0%b5%d0%b2%d0%bd%d0%be%d0%b1%d1%8a%d0%bb%d0%b3%d0%b0%d1%80%d1%81%d0%ba%d0%b8%d1%8f%d1%82-%d0%ba%d0%b0%d0%bb%d0%b5%d0%bd%d0%b4%d0%b0%d1%80/">
+<a href="https://www.alenmak.org/statii.php?id=53">
   <img class="titleimg"  src="links/dilyan.ivanov.rozeta.png"/><br/>
-  <?php tr('БЪЛГАРСКА ИСТОРИЯ - Древнобългарският календар', 'BULGARIAN HISTORY - The Ancient Bulgarian Calendar', 'BULGARISCHE GESCHICHTE - Der alte Bulgarische Kalender', 'ИСТОРИЯ БОЛГАРИИ - Древний болгарский календарь');?>
+  <?php tr('БЪЛГАРСКА ИСТОРИЯ - Древнобългарският календар', 'BULGARIAN HISTORY - The Ancient Bulgarian Calendar', 'BULGARISCHE GESCHICHTE - Der alte bulgarische Kalender', 'ИСТОРИЯ БОЛГАРИИ - Древний болгарский календарь');?>
 </a>
 </div>
 
@@ -118,6 +109,36 @@
   <?php tr('Календарът на древните българи... - Я. Шопов', 'The calendar of the ancient Bulgarians - Y. Shopov', 'Der Kalender der alten Bulgaren - Y. Shopov', 'Календарь древних болгар - Я. Шопов');?>
   <a class="cache" href="links/shopov.pdf"></a>
 </a>
+</div>
+
+<div class="linkitem">
+<a href="https://www.spisanie8.bg/автори/загадки/2503-дао-на-българския-календар.html">
+  <img class="titleimg"  src="images/dao.png"/><br/>
+  <?php tr('Дао на българския календар - Георги Велев', 'Dao of the Bulgarian Calendar - Georgi Velev', 'Dao des Bulgarischen Kalenders - Georgi Welew', 'Дао болгарского календаря - Георги Велев');?><br/>
+  <?php tr('Вж: ', 'See: ', 'Schauen Sie: ', 'См: ');?>
+  <u><a href="https://spisanie8.bg/списание/списание-8-брой-52014-г.html"><?php tr('Целия брой', 'The whole magazine', 'Die ganze Zeitschrift', 'Весь журнал');?></a></u>
+  <?php tr('или', 'or', 'oder', 'или');?>
+  <u><a href="links/daobgkalendar.pdf"><?php tr('статията', 'the article', 'Artikel', 'статья');?></a></u>
+  <a class="cache" href="links/daobgkalendar.pdf"></a>
+</a>
+</div>
+
+<div class="linkitem">
+<a href="https://www.youtube.com/watch?v=uGX0r6q1A_Y">
+  <img class="titleimg"  src="images/tsanov.png"/><br/>
+  <?php tr('Цанов НАПРЕД и НАГОРЕ - Древният БЪЛГАРСКИ календар - коя година/наистина/ идва?', 'Tsanov FORWARD and UP - The Ancient Bulgarian Calendar which year /really/ comes?', 'Tzanow VORWÄRTS und AUF - Der uralt bulgarische Kalender, welches Jahr /wirklich/ kommt? ', 'Цанов ВПЕРЁД и ВВЕРХ - Древний болгарский календарь, какой год /действительно/ приходит?');?>
+</a>
+<a class="cache" href="links/tsanov.mkv"></a>
+</div>
+
+<div class="linkitem">
+<a href="<?php tr('https://bg.wikipedia.org/wiki/%D0%9F%D1%80%D0%B0%D0%B1%D1%8A%D0%BB%D0%B3%D0%B0%D1%80%D1%81%D0%BA%D0%B8_%D0%BA%D0%B0%D0%BB%D0%B5%D0%BD%D0%B4%D0%B0%D1%80',
+                  'https://en.wikipedia.org/wiki/Bulgar_calendar','https://en.wikipedia.org/wiki/Bulgar_calendar',
+                  'https://bg.wikipedia.org/wiki/%D0%9F%D1%80%D0%B0%D0%B1%D1%8A%D0%BB%D0%B3%D0%B0%D1%80%D1%81%D0%BA%D0%B8_%D0%BA%D0%B0%D0%BB%D0%B5%D0%BD%D0%B4%D0%B0%D1%80');?>">
+  <img class="titleimg"  src="images/wikipedia.png"/><br/>
+  <?php tr('Прабългарски календар', 'Bulgar calendar', 'Protobulgaren Kalender', 'Булгарский календарь');?>
+</a>
+<a class="cache" href="links/wiki.pdf"></a>
 </div>
 
 <div class="linkitem">
@@ -131,7 +152,7 @@
 <div class="linkitem">
 <a href="http://protobulgarians.com/Kalendar%20na%20prabaalgarite.htm">
   <img class="titleimg"  src="links/Kalendarat-na-prabalgarite-preob.jpg"/><br/>
-  <?php tr('Календар на (zvaniya-na-mesecite.pdfпра-)българите', 'The calendar of (Proto-)Bulgarians', 'Der Kalender der (Proto-)Bulgaren - Y. Shopov', 'Календарь (прото-)булгары');?>
+  <?php tr('Календар на (пра-)българите', 'The calendar of (Proto-)Bulgarians', 'Der Kalender der (Proto-)Bulgaren - Y. Shopov', 'Календарь (прото-)булгары');?>
 </a>
 <a class="cache" href="links/Nachalo-na-godinata-v-Prabalgarskiya-kalendar.pdf"></a>
 </div>
@@ -139,7 +160,7 @@
 <div class="linkitem">
 <a href="http://protobulgarians.com/Statii%20za%20prabaalgarite/Kalendar%20kitayski-new.htm">
   <img class="titleimg"  src="links/protobulgarians.jpg"/><br/>
-  <?php tr('За животинските названия в календара', 'About animal names in the calendar', 'Über Tier Namen im Kalender', 'О животинских названиях в календаре');?>
+  <?php tr('За животинските названия в календара', 'About animal names in the calendar', 'Über die Tiernamen im Kalender', 'О животинских названиях в календаре');?>
 </a>
 <a class="cache" href="links/Zhivotinski-nazvaniya-na-godinite.pdf"></a>
 </div>
@@ -152,12 +173,14 @@
 <a class="cache" href="links/Nazvaniya-na-mesecite.pdf"></a>
 </div>
 
+<!--
 <div class="linkitem">
 <a href="http://bulgaria-is-alive.com/kalendar.html">
   <img class="titleimg"  src="images/fakela.png"/><br/>
-  <?php tr('Древна България е жива - ЖИВОТИНСКИ КАЛЕНДАР НА ПРАБЪЛГАРИТЕ', 'Ancient Bulgaria is alive - THE ANIMAL CALENDER OF BULGARIANS', 'Das alte Bulgarien lebt - TIERKALENDER DER PROTOBULGAREN', 'Древняя Болгария жива - ЖИВОТИНСКИЙ КАЛЕНДАРЬ ПРОТОБУЛГАРЫ');?>
+  <?php tr('Древна България е жива - ЖИВОТИНСКИ КАЛЕНДАР НА ПРАБЪЛГАРИТЕ', 'Ancient Bulgaria is alive - THE ANIMAL CALENDAR OF THE ANCIENT BULGARIANS', 'Das alte Bulgarien lebt - TIERKALENDER DER PROTOBULGAREN', 'Древняя Болгария жива - ЖИВОТИНСКИЙ КАЛЕНДАРЬ ПРОТОБУЛГАРЫ');?>
 </a>
 </div>
+-->
 
 <div class="linkitem">
 <a href="https://www.youtube.com/watch?v=EujVzngonxM&feature=youtu.be&list=PLC1L34JwNaURJW3LnqdHzPCV6qGvL_GkO&t=425">
@@ -180,9 +203,9 @@
 </div>
 
 <div class="linkitem">
-<a href="http://www.bulgari-istoria-2010.com/booksBG/Prabg_kalendar.pdf">
+<a href="links/Prabg_kalendar.pdf">
   <img class="titleimg"  src="images/rozeta-pliska.svg" style="max-height: 100px; max-width: 100px;"/><br/>
-  <?php tr('ДРЕВНОБЪЛГАРСКИЯТ КАЛЕНДАР – МИТОВЕ И РЕАЛНОСТИ. ПРОИЗХОД И ЗНАЧЕНИЯ НА НАЗВАНИЯТА', 'THE ANCIENT BULGARIAN CALENDAR - MYTS AND REALITIES. ORIGIN AND SIGNATURE OF THE NAMES', 'DER ANTIKE BULGARISCHE KALENDER - MYTHEN UND REALITÄTEN. HERKUNFT UND BEDEUTUNG DER NAMEN', 'ДРЕВНОБОЛГАРСКИЙ КАЛЕНДАРЬ - МИФЫ И РЕАЛИИ. ПРОИСХОЖДЕНИЕ И ЗНАЧЕНИЯ НАЗВАНИЙ');?>
+  <?php tr('ДРЕВНОБЪЛГАРСКИЯТ КАЛЕНДАР – МИТОВЕ И РЕАЛНОСТИ. ПРОИЗХОД И ЗНАЧЕНИЯ НА НАЗВАНИЯТА', 'THE ANCIENT BULGARIAN CALENDAR - MYTHS AND REALITIES. ORIGIN AND SIGNATURE OF THE NAMES', 'DER ANTIKE BULGARISCHE KALENDER - MYTHEN UND REALITÄTEN. HERKUNFT UND BEDEUTUNG DER NAMEN', 'ДРЕВНОБОЛГАРСКИЙ КАЛЕНДАРЬ - МИФЫ И РЕАЛИИ. ПРОИСХОЖДЕНИЕ И ЗНАЧЕНИЯ НАЗВАНИЙ');?>
 
   <!-- http://www.bulgari-istoria-2010.com/booksBG/Prabg_kalendar.pdf -->
 </a>
@@ -191,7 +214,7 @@
 
 
 <div class="linkitem">
-<a href="http://ziezi.net/spiridon.html">
+<a href="links/Istoriya-vo-kratce-o-Bolgarskom-narode-slavenskom.pdf">
   <img class="titleimg"  src="images/rozeta-pliska.svg" style="max-height: 100px; max-width: 100px;"/><br/>
   <?php tr('История во кратце о болгарском народе славенском написа Иеросхимонах Спиридон Габровски в лето 1792', 'Short history of Bulgarian Slavic Nation, written by hieromonk Spyridon Gabrovski in 1792', 'Kurtz Geschichte des Bulgarische Nation der slawischen Sprache von Priestermönch Spyridon Gabrovski im Sommer 1792 geschrieben', 'История болгарского народа славянского языка, написанная Иеросимонахом Спиридоном Габровским летом 1792 года');?>
 </a>
@@ -199,32 +222,62 @@
 </div>
 
 <div class="linkitem">
-<a href="http://islan.dir.bg/_wm/library/?df=660100">
+<a href="links/islan">
   <img class="titleimg"  src="images/islan.png" style="max-height: 100px; max-width: 100px;"/><br/>
   <?php tr('БЪЛГАРСКИ КАЛЕНДАР', 'BULGARIAN CALENDAR', 'BULGARISCHER KALENDAR', 'БОЛГАРСКИЙ КАЛЕНДАРЬ');?>
 </a>
+<!-- http://islan.dir.bg/_wm/library/?df=660100" -->
 <a class="cache" href="links/islan"></a>
 </div>
 
+<div class="linkitem">
+<a href="https://www.youtube.com/watch?v=yP_enTvipYg&app=desktop">
+  <img class="titleimg"  src="images/stoycho-kerev-yavor-shopov.png"/><br/>
+  <?php tr('НАЙ- ТОЧНИЯТ КАЛЕНДАР Е СЪЗДАДЕН ОТ ДРЕВНИТЕ БЪЛГАРИ със Стойчо Керев и Явор Шопов', 'THE MOST ACCURATE CALENDAR HAS BEEN CREATED BY ANCIENT BULGARIANS with Stoycho Kerev and Yavor Shopov', 'DER GENAUSTE KALENDER WURDE VON ALTEN BULGARERN ERSTELLT - Rubrik mit Stojtscho Kerew und Jawor Schopow', 'САМЫЙ ТОЧНЫЙ КАЛЕНДАРЬ СОЗДАН ДРЕВНИМИ БОЛГАРАМИ - рубрика Стойчо Керев и Явор Шопов');?>
+</a>
+<a class="cache" href="video.php?lang=<?php tr('bg', 'en', 'de', 'ru');?>&video=stoycho-kerev-yavor-shopov.mkv&bg=НАЙ- ТОЧНИЯТ КАЛЕНДАР Е СЪЗДАДЕН ОТ ДРЕВНИТЕ БЪЛГАРИ със Стойчо Керев и Явор Шопов&en=THE MOST ACCURATE CALENDAR HAS BEEN CREATED BY ANCIENT BULGARIANS with Stoycho Kerev and Yavor Shopov&de=DER GENAUSTE KALENDER WURDE VON ALTEN BULGARERN ERSTELLT - Rubrik mit Stojtscho Kerew und Jawor Schopow&ru=САМЫЙ ТОЧНЫЙ КАЛЕНДАРЬ СОЗДАН ДРЕВНИМИ БОЛГАРАМИ - рубрика Стойчо Керев и Явор Шопов"></a>
+</div>
+
+<!--
 <div class="linkitem">
 <a href="http://calendar.samoistina.com/">
   <img class="titleimg"  src="links/calendar.samoistina.com.gif"/><br/>
   <?php tr('Календар', 'Calendar', 'Kalender', 'Календарь');?>
 </a>
 </div>
+-->
 
 <div class="linkitem">
 <a href="<?php tr('http://balkan1.blog.bg/technology/2010/01/18/bylgarskiiat-kalendar.474831', 'http://balkan1.blog.bg/politika/2011/01/28/bulgarian-sun-jupiter-calendar.675596', 'http://balkan1.blog.bg/politika/2011/01/28/bulgarian-sun-jupiter-calendar.675596', 'http://balkan1.blog.bg/technology/2010/01/18/bylgarskiiat-kalendar.474831');?>">
   <img class="titleimg"  src="links/rusi-ivanov.jpg"/><br/>
   <?php tr('РАЗПРОСТРАНЯВАЙТЕ БЪЛГАРСКИЯ КАЛЕНДАР', 'SPREAD THE BULGARIAN CALENDAR', 'VERBREITEN SIE DEN BULGARISCHEN KALENDER', 'РАСПРОСТРАНЯЙТЕ БОЛГАРСКИЙ КАЛЕНДАРЬ');?>
 </a>
+<a class="cache" href="links/balkan1.pdf"></a>
 </div>
 
 <div class="linkitem">
-<a href="http://www.theworldcalendar.org">
+<a href="<?php tr('https://en.wikipedia.org/wiki/World_Calendar', 'https://en.wikipedia.org/wiki/World_Calendar', 'https://de.wikipedia.org/wiki/Weltkalender', 'https://en.wikipedia.org/wiki/World_Calendar');?>">
   <img class="titleimg"  src="images/twcalendar.png"/><br/>
   <?php tr('Идея за нов календар (английски)', 'Idea for new calendar system (English)', 'Idee für neues Kalendersystem (Englisch)', 'Идея новой системы календаря (английский)');?>
 </a>
+<a class="cache" href="links/world-calender-idea.pdf"></a>
+</div>
+
+<div class="linkitem">
+<a href="http://macedonia.kroraina.com/vz1a/vz1a_prit_01.html">
+  <img class="titleimg"  src="images/zlatarski.png"/><br/>
+  <?php tr('БЪЛГАРСКО ЛЕТОБРОЕНИЕ - Васил Н. Златарски', 'BULGARIAN YEAR COUNTING - Vassil N. Zlatarski', 'BULGARISCHE BRÜDER - Wassil N. Zlatarski', 'БОЛГАРСКОЕ ЛЕТОСЧИТЕНИЕ - Васил Н. Златарски');?>
+</a>
+<a class="cache" href="links/zlatarski/"></a>
+</div>
+
+<div class="linkitem">
+<!-- <a href="https://bg-nacionalisti.org/BNF/index.php?PHPSESSID=f1bd07e67535e508514f3785ad58a85d;action=downloads;sa=view;down=2660"> -->
+<a href="https://bg-nacionalisti.org/BNF/index.php?action=downloads;sa=downfile&id=2660;t=1671706500">
+  <img class="titleimg"  src="images/rogev.png"/><br/>
+  <?php tr('Астрономически основи на прабългарското летоброене - Борис Рогев', 'Astronomical foundations of the proto-Bulgarian calendar - Boris Rogev', 'Astronomische Grundlagen des protobulgarischen Kalenders - Boris Rogew', 'Астрономические основы протоболгарского календаря - Борис Рогев');?>
+</a>
+<a class="cache" href="links/B_Rogev-Astronom-Osnovi-BG-Letobroene.pdf"></a>
 </div>
 
 <br/>

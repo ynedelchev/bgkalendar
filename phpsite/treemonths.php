@@ -109,6 +109,8 @@ $prefix = 'mobile';
              const mnamebg = prefix + "daybg" + (indexbg + i);
              const mnamegr = prefix + "daygr" + (indexgr + i);
 
+             const indexStringParam = "index:" + (indexbg + i);
+
              var bg = document.getElementById(mnamebg);
              var gr = document.getElementById(mnamegr);
 
@@ -117,9 +119,9 @@ $prefix = 'mobile';
                 bg.onblur      = function () { unfocused(mnamebg, mnamegr); }
                 bg.onmouseover = function () {;    mover(mnamebg, mnamegr); }
                 bg.onmouseout  = function () {      mout(mnamebg, mnamegr); }
-                bg.onmousedown = function () {     mdown(mnamebg, mnamegr, "<?php echo $DAYS_BG_URL_PARAMETER ?>", indexbg + i); }
-                bg.onmouseup   = function () {       mup(mnamebg, mnamegr, "<?php echo $DAYS_BG_URL_PARAMETER ?>", indexbg + i); }
-                bg.onkeypress  = function () {    kpress(mnamebg, mnamegr, "<?php echo $DAYS_BG_URL_PARAMETER ?>", indexbg + i); }
+                bg.onmousedown = function () {     mdown(mnamebg, mnamegr, "<?php echo $DAYS_BG_URL_PARAMETER ?>", indexStringParam); }
+                bg.onmouseup   = function () {       mup(mnamebg, mnamegr, "<?php echo $DAYS_BG_URL_PARAMETER ?>", indexStringParam, "<?php echo $lang;?>"); }
+                bg.onkeypress  = function () {    kpress(mnamebg, mnamegr, "<?php echo $DAYS_BG_URL_PARAMETER ?>", indexStringParam); }
                 bg.setAttribute("tabindex", i + 1);
                 bg.tabIndex =               i + 1;
              }
@@ -133,6 +135,8 @@ $prefix = 'mobile';
           for (i = 0; i <= (124); i++) { // 124 is about 4 months 31 days each.
              const mnamebg = prefix + "daybg" + (indexbg + i);
              const mnamegr = prefix + "daygr" + (indexgr + i);
+
+             const indexStringParam = "index:" + (indexgr + i);
 
              var bg = document.getElementById(mnamebg);
              var gr = document.getElementById(mnamegr);
@@ -159,9 +163,9 @@ $prefix = 'mobile';
                 gr.onblur      = function () { unfocused(mnamebg, mnamegr); }
                 gr.onmouseover = function () {     mover(mnamebg, mnamegr); }
                 gr.onmouseout  = function () {      mout(mnamebg, mnamegr); }
-                gr.onmousedown = function () {     mdown(mnamebg, mnamegr, "<?php echo $DAYS_GR_URL_PARAMETER;?>", indexgr + i); }
-                gr.onmouseup   = function () {       mup(mnamebg, mnamegr, "<?php echo $DAYS_GR_URL_PARAMETER;?>", indexgr + i); }
-                gr.onkeypress  = function () {    kpress(mnamebg, mnamegr, "<?php echo $DAYS_GR_URL_PARAMETER;?>", indexgr + i); }
+                gr.onmousedown = function () {     mdown(mnamebg, mnamegr, "<?php echo $DAYS_GR_URL_PARAMETER;?>", indexStringParam); }
+                gr.onmouseup   = function () {       mup(mnamebg, mnamegr, "<?php echo $DAYS_GR_URL_PARAMETER;?>", indexStringParam, "<?php echo $lang;?>"); }
+                gr.onkeypress  = function () {    kpress(mnamebg, mnamegr, "<?php echo $DAYS_GR_URL_PARAMETER;?>", indexStringParam); }
                 gr.setAttribute("tabindex", 124 + i + 1);
                 gr.setAttribute("tabIndex", 124 + i + 1);
                 gr.tabIndex    =            124 + i + 1 ;
@@ -174,7 +178,7 @@ $prefix = 'mobile';
 <a name="changeddate"/>
 
 <div style="float: left; margin-right: 2em; max-width: 46%;">
-   <span class="calendartypetitle"><?php tr('Древен Български<br/> Календар', 'Ancient Bulgarian Calendar', 'Der uralt Bulgarish Kalender', 'Древний Болгарский Календарь'); ?></span>
+   <span class="calendartypetitle"><?php tr('Древен Български<br/> Календар', 'Ancient Bulgarian Calendar', 'Der alte bulgarische Kalender', 'Древний Болгарский Календарь'); ?></span>
    <br/>
    <nobr><?php tr('Ден',   'Day',   'Tag',   'День');   echo ": "; echo $daybgformatted;?>,</nobr><br/>
    <nobr><?php tr('Месец', 'Month', 'Monat', 'Месяц');  echo ": "; echo $periodsbg[1]->getStructure()->getName($lang);?>,</nobr><br/>
@@ -207,7 +211,7 @@ $prefix = 'mobile';
 </div>
 
 <div style="float: left; max-width: 46%;">
-   <span class="calendartypetitle"><?php tr('<nobr>Съвременен Грегориански</nobr><br/> Календар', 'Modern Gregorian Calendar', 'Modernen Gregorischen Kalender', 'Современный Грегорианский Календарь');?></span>
+   <span class="calendartypetitle"><?php tr('<nobr>Съвременен Григориански</nobr><br/> Календар', 'Modern Gregorian Calendar', 'Der moderne gregorianische Kalender', 'Современный Григорианский Календарь');?></span>
    <br/>
    <nobr><?php tr('Ден', 'Day', 'Tag', 'День');?>: <?php echo formatMinimumDigits($daygr, 2);?>,</nobr><br/>
    <nobr><?php tr('Месец', 'Month', 'Monat', 'Месяц');?>: <?php echo $periodsgr[1]->getStructure()->getName($lang);?>,</nobr><br/>
@@ -231,11 +235,11 @@ $prefix = 'mobile';
    &nbsp; &nbsp;
    <br/>
    <br/>
-   <?php $igr = drawMonth($prevGrMonthYear, $prevGrMonthName, $prevGrMonthDays, $prevGrMonthWeekStart, $igr, null, $prefix)?>
+   <?php $igr = drawMonth($prevGrMonthYear, $prevGrMonthName, $prevGrMonthDays, $prevGrMonthWeekStart, $igr, null, $prefix, $bc)?>
    <br/>
-   <?php $igr = drawMonth($currGrMonthYear, $currGrMonthName, $currGrMonthDays, $currGrMonthWeekStart, $igr, $tgr, $prefix)?>
+   <?php $igr = drawMonth($currGrMonthYear, $currGrMonthName, $currGrMonthDays, $currGrMonthWeekStart, $igr, $tgr, $prefix, $bc)?>
    <br/>
-   <?php $igr = drawMonth($nextGrMonthYear, $nextGrMonthName, $nextGrMonthDays, $nextGrMonthWeekStart, $igr, null, $prefix)?>
+   <?php $igr = drawMonth($nextGrMonthYear, $nextGrMonthName, $nextGrMonthDays, $nextGrMonthWeekStart, $igr, null, $prefix, $bc)?>
    <br/>
 </div>
 <div style="clear: both;">&nbsp;</div>

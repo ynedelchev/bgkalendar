@@ -83,7 +83,7 @@ $nextBgMonthWeekStartGr = bcmod(bcsub($nextBgMonthStart, $diffBgGr), 7);
 <head>
    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
    <meta name="viewport" content="width=device-width, initial-scale=0.9"/>
-   <title><?php tr('Българският Календар', 'The Bulgarian Calendar', 'Der Bulgarisch Kalender', 'Болгарский Календарь')?></title>
+   <title><?php tr('Българският Календар', 'The Bulgarian Calendar', 'Der bulgarische Kalender', 'Болгарский Календарь')?></title>
    <link rel="stylesheet" type="text/css" href="../css/flags.css" /> 
    <link rel="stylesheet" type="text/css" href="../navigation.css" /> 
    <link rel="stylesheet" type="text/css" href="../bgkalendar.css" /> 
@@ -210,10 +210,10 @@ $nextBgMonthWeekStartGr = bcmod(bcsub($nextBgMonthStart, $diffBgGr), 7);
      src="../images/fork-me-on-github.png"
      alt="Fork me on GitHub" usemap="#github">
   <map name="github">
-    <area shape="poly" coords="12,0,148,138,148,74,74,0,12,0" href="https://github.com/ynedelchev/bgkalendar" alt="bgkalendar">
+    <area shape="poly" coords="12,0,148,138,148,74,74,0,12,0" href="https://github.com/bgkalendar/bgkalendar" alt="bgkalendar">
   </map>
 <!-- Fork Me On Github End -->
-<h1><span class="toptitle"><?php tr('Българският Календар', 'The Bulgarian Calendar', 'Der Bulgarisch Kalender', 'Болгарский Календарь')?></span></h1>
+<h1><span class="toptitle"><?php tr('Българският Календар', 'The Bulgarian Calendar', 'Der bulgarische Kalender', 'Болгарский Календарь')?></span></h1>
 <nav>
 <div class="toptitle"> 
 
@@ -301,7 +301,7 @@ $nextBgMonthWeekStartGr = bcmod(bcsub($nextBgMonthStart, $diffBgGr), 7);
     </td>
     <td valign="top">
       <div class="calendartypetitle">
-          <?php tr('Съвременен Грегориански<br/> Календар', 'Modern Gregorian Calendar', 'Modernen Gregorischen Kalender', 'Современный Грегорианский Календарь');?>
+          <?php tr('Съвременен Григориански<br/> Календар', 'Modern Gregorian Calendar', 'Modernen Gregorischen Kalender', 'Современный Григорианский Календарь');?>
       </div>
     </td>
   </tr>
@@ -398,27 +398,27 @@ $nextBgMonthWeekStartGr = bcmod(bcsub($nextBgMonthStart, $diffBgGr), 7);
    признат за най-съвършенния в света. За начална точка на летоброенето е приет денят на зимното 
    слънцестоене (21-ви декември) през 5505 година преди Хр.<br/>
    Тази страница представлява опит за компютърен модел на <a href="../kalendar.html">древният български календар</a> 
-   и сравнението му със съвременния грегориански календар.
+   и сравнението му със съвременния григориански календар.
 <?php elseif ($lang == 'en') : ?>
-   Ancient Bulgarians, who lived on Bulgarian land, created their own callendar system. The Bulgarian Callendar has been 
-   reconstrucuted basedon on writen historical artefacts (<a href="../imennik.html">Namelist of Bulgarian Rulers</a>), 
+   Ancient Bulgarians, who lived on Bulgarian land, created their own calendar system. The Bulgarian Callendar has been 
+   reconstructed based on written historical artefacts (<a href="../imennik.html">Namelist of Bulgarian Rulers</a>), 
    Bulgarian national folklore and legends. Undisputed success is the official recognition from UNESCO, that this is 
-   the most perfect and correct Callendar system known to the world. The start of this calendar system lays on the 
+   the most perfect and correct Callendar system known to the world. The start of this calendar system is based on the 
    winter solstice (21-st of December) 5505 years before Christ.<br/>
    This page is an attempt for a computer model of <a href="../kalendar-en.html">the ancient Bulgarian calendar</a> and its 
    comparison with the modern Gregorian calendar.
 <?php elseif ($lang == 'de') : ?>
-   Das alte Bulgaren, die in bulgarisch Land gelebt hat, erstellt einen eigenen Kalender. Der bulgarische Kalender. 
-   uber geschrieben historischen Daten (<a href="../imennik.html">Namensliste der bulgarischen Khane</a>) und Volks Legenden umgebaut war.
+   Die alten Bulgaren, die auf dem Gebiet des heutigen Bulgariens lebten, entwickelten einen eigenen Kalender.
+   uber geschrieben historischen Daten (<a href="../imennik.html">Namensliste der bulgarischen Herrscher</a>) und Volks Legenden umgebaut war.
    Der unbestrittene Erfolg ist die officielle Anerkennung durch die UNESCO, die er als die vollkommenste in der Welt anerkannt.
    Der Ausgangspunkt der Chronologie ist Tag des Winters akzeptiert Solstice (21. Dezember) in 5505 Jahre vor Christus.
    Diese Seite ist ein Computermodelanlauf von <a href="../kalendar.html">des Bulgarischen Kalender</a> und seinen Vergleich mit modernen Gregorischen Kalender.
 <?php elseif ($lang == 'ru') : ?>
 
-   Древние болгары, жившие на территорий Балканского полуострова, пользовались собственным календарём, созданный их предками.
+   Древние болгары, жившие на территорий Балканского полуострова, пользовались собственным календарём, созданным их предками.
    Мы восстановили здесь календарь на основании письменных исторических источников как (<a href="../imennik.html">Именник Болгарских Канов</a>), легенд и современных исследований. Он признан ЮНЕСКО и считается одним из самых совершенных.
 Отправной точкой в летоисчислении принимается день зимнего солнцестояния (21 декабря) 5505 года до нашей эры.
-   Наш сайт дает представлление о <a href="../kalendar.html">древнем болгарском календаре</a> в удобном для пользователей виде, а также предоставляет возможность сравнить его с современным Грегорианским календарём.
+   Наш сайт дает представление о <a href="../kalendar.html">древнем болгарском календаре</a> в удобном для пользователей виде, а также предоставляет возможность сравнить его с современным Григорианским календарём.
 <?php endif ?>
 <br/>
 
@@ -429,7 +429,7 @@ $nextBgMonthWeekStartGr = bcmod(bcsub($nextBgMonthStart, $diffBgGr), 7);
    <br/><br/>The site "Bulgarian Calendar", supports the initiative «Pro Bulgarian Style Cyrillic Font». 
    For more information, see <a href="../kupu%D0%BBu%D1%86a-en.html">here</a>.
 <?php elseif ($lang == 'de') : ?>
-   <br/><br/>Die Webseite "Der Bulgarischer Kalender", unterstützt die Initiative  «Für Bulgarisch Kyrillisch Schriftart». 
+   <br/><br/>Die Webseite "Der bulgarischer Kalender", unterstützt die Initiative  «Für Bulgarisch Kyrillisch Schriftart». 
    Weitere Informationen finden Sie <a href="../kupu%D0%BBu%D1%86a-de.html">hier</a>.
 <?php elseif ($lang == 'ru') : ?>
    <br/><br/>
@@ -440,7 +440,7 @@ $nextBgMonthWeekStartGr = bcmod(bcsub($nextBgMonthStart, $diffBgGr), 7);
 
 <a name="changeddatebg"/>
 <div class="calendartypetitle">
-   <?php tr('Древен Български Календар', 'Ancient Bulgarian Calendar', 'Der uralt Bulgarish Kalender', 'Древний Болгарский Календарь'); ?>
+   <?php tr('Древен Български Календар', 'Ancient Bulgarian Calendar', 'Der alte bulgarische Kalender', 'Древний Болгарский Календарь'); ?>
 </div>
 <br/>
 <nobr><?php tr('Ден',   'Day',   'Tag',   'День');   echo ": "; echo $daybgformatted;?>,</nobr> 
@@ -515,7 +515,7 @@ $nextBgMonthWeekStartGr = bcmod(bcsub($nextBgMonthStart, $diffBgGr), 7);
                 echo seqPrefix($periodsbg[2]->getNumber()+1, 'fnnm'); 
                 tr(' от началото на Четиригодие', 
                    ' from the beginning of four year period', 
-                   ' von dem Anfang als vier Jahre lange Abschnitt', 
+                   ' seit Beginn des Vierjahreszeitraums', 
                    ' с начала четырёхлетнего периода');
                 ?>
                 <br/>
@@ -524,7 +524,7 @@ $nextBgMonthWeekStartGr = bcmod(bcsub($nextBgMonthStart, $diffBgGr), 7);
                 echo seqPrefix($yearbginstaryear, 'fnnm'); 
                 tr(' от началото на 60 годишния Звезден Ден', 
                    ' from the beginning of the 60 year long Star Day', 
-                   ' von dem Anfang als 60 Jahre lange Sternwoche', 
+                   ' seit Beginn des 60-jährigen Sterntages', 
                    ' с начала очередного 60-летнего Звездного Дня');
                 ?>
            </td>
@@ -553,7 +553,7 @@ $nextBgMonthWeekStartGr = bcmod(bcsub($nextBgMonthStart, $diffBgGr), 7);
        </tr>
        <tr>
             <td class="details bold">
-                <a class="period" href="../kalendar<?php tr('','-en','','');?>.html#420"><?php tr('Звездна Седмица', 'Star Week', 'Sternwoche', 'Звездная Неделя');?></a>:
+                <a class="period" href="../kalendar<?php tr('','-en','','');?>.html#420g"><?php tr('Звездна Седмица', 'Star Week', 'Sternwoche', 'Звездная Неделя');?></a>:
             </td>
             <td class="details detailsleft nobr"><?php echo seqPrefix($periodsbg[5]->getNumber()+1, 'fnff');?></td>
 
@@ -581,7 +581,7 @@ $nextBgMonthWeekStartGr = bcmod(bcsub($nextBgMonthStart, $diffBgGr), 7);
 
 <a name="changeddategr"/>
 <div class="calendartypetitle">
-   <?php tr('Съвременен Грегориански Календар', 'Modern Gregorian Calendar', 'Modernen Gregorischen Kalender', 'Современный Грегорианский Календарь');?>
+   <?php tr('Съвременен Григориански Календар', 'Modern Gregorian Calendar', 'Der moderne gregorianische Kalender', 'Современный Григорианский Календарь');?>
 </div>
 <div>
 <nobr><?php tr('Ден', 'Day', 'Tag', 'День');?>: <?php echo formatMinimumDigits($daygr, 2);?>,</nobr>
@@ -741,7 +741,7 @@ $nextBgMonthWeekStartGr = bcmod(bcsub($nextBgMonthStart, $diffBgGr), 7);
                  <?php 
                  tr('Именник на Българските Канове', 
                     'Name List of Bulgarian Khans', 
-                    'Namensliste der bulgarischen Khane', 
+                    'Namensliste der bulgarischen Herrscher', 
                     'Именник болгарских канов');
                  ?>
              </span>
@@ -770,14 +770,14 @@ $nextBgMonthWeekStartGr = bcmod(bcsub($nextBgMonthStart, $diffBgGr), 7);
 <div class="footerfloat">
  <span class="footer bold"><?php tr('Контакт', 'Contacts', 'Kontakte', 'Контакт');?></span></b>
  <ul>
-     <li><a class="footer" href="mailto:admin@bgkalendar.com"><span class="footer">admin@bgkalendar.com</span></a></li>
+     <li><a class="footer" href="mailto:admin [а] bgkalendar.com"><span class="footer">admin[а]bgkalendar.com</span></a></li>
  </ul>
 </div>
 <div class="footerfloat">
  <span class="footer bold"><?php tr('Разработка', 'Development', 'Entwicklung', 'Разработка');?></span>
  <ul>
      <li>
-         <a class="footer" href="https://github.com/ynedelchev/bgkalendar/">
+         <a class="footer" href="https://github.com/bgkalendar/bgkalendar/">
              <span class="footer">
                  <?php 
                  tr('Изходен код', 'Source code', 'Quellcode', 'Исходный код');
