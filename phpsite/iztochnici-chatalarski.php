@@ -36,11 +36,20 @@
   Според Александра Делова (виж секция <a href="links/Astronomiya-na-PraBalgarite-Aleksandra-Delova.pdf">Връзка с други календарни системи</a>),
   тя съответства на 821<sup>-ва</sup> горина от Григорианския календар.
 <?php elseif ($lang == 'en') : ?>
-The translation of this paragraph is not ready yet. If you want to contribute to that translation, please contact admin [a] bgkalendar.com. Link to the <a href="iztochnici.php?lang=bg#chatalarski">Bulgarian version</a>.
+The Chatalar inscription was carved on a stone column commissioned by the Bulgarian ruler Omurtag. It was discovered in 1905 near the village of Chatalar (today's <a href="https://osm.org/go/x1sXryc--?m=">Khan Krum</a>, near Shumen) by archaeologist Rafail Popov during excavations.<br/>
+The column and its inscription are of particular interest to the study of the Ancient Bulgarian Calendar because they contain a dual date: one according to the Ancient Bulgarian Calendar (<b>SIGOR ELEM</b> or <b>SHIGOR ELEM</b>) and one according to the dating system of the Eastern Roman Empire (the 15th indiction).<br/>
+The original inscription uses what are known as “Greek letters”: <b>CΙΓΟΡ ΕΛΕΜ</b> (<img src="images/sigorelem.png" alt="SIGOR ELEM"/>; <b>SIGOR ELEM</b>). Since Greek had no letter for the sound “SH”, it is assumed that the original pronunciation was <b>SHIGOR</b>, or perhaps even <b>SHEGOR</b>, if the first unstressed syllable had been reduced. This corresponds to the reconstructed year name <span class="oldbgr">shegor</span> in the Name List of Bulgarian Rulers. The word <b>ΕΛΕΜ</b> (<b>ELEM</b>) also matches the reconstructed month name <span class="oldbgr">elem</span> in that list. <br/><br/>
+The 15th indiction in the dating system of the Eastern Roman Empire overlaps with the end of 821 and the beginning of 822 in the Gregorian calendar. This allows us to date the Ancient Bulgarian year of the ox (<b>shegor</b>) fairly precisely. According to Alexandra Delova (see <a href="links/Astronomiya-na-PraBalgarite-Aleksandra-Delova.pdf">Connections with other calendar systems</a>), it corresponds to 821 in the Gregorian calendar.
 <?php elseif ($lang == 'de') : ?>
-Die Übersetzung ist noch nicht fertig. Um diesen Absatz zu übersetzen, wenden Sie sich bitte an admin [a] bgkalendar.com.  Link zu einer Seite <a href="iztochnici.php?lang=en#chatalarski">in Englisch</a>.
+Die Tschatalar-Inschrift wurde auf eine steinerne Säule gemeißelt und im Auftrag des bulgarischen Herrschers Omurtag angefertigt. Sie wurde 1905 bei archäologischen Ausgrabungen vom Archäologen Rafail Popow in der Nähe des Dorfes Tschatalar (dem heutigen <a href="https://osm.org/go/x1sXryc--?m=">Chan Krum</a> bei Schumen) entdeckt.<br/>
+Die Säule und ihre Inschrift sind für die Erforschung des alten bulgarischen Kalenders besonders interessant, da sie eine doppelte Datierung enthalten: nach dem alten bulgarischen Kalender (<b>SIGOR ELEM</b> oder <b>SHIGOR ELEM</b>) und nach der Zeitrechnung des Oströmischen Reiches (15. Indiktion).<br/>
+Die ursprüngliche Schreibweise verwendet die sogenannten „griechischen Buchstaben“: <b>CΙΓΟΡ ΕΛΕΜ</b> (<img src="images/sigorelem.png" alt="SIGOR ELEM"/>; <b>SIGOR ELEM</b>). Da es im Griechischen keinen Buchstaben für den Laut „SCH“ gab, wird angenommen, dass die ursprüngliche Aussprache <b>SHIGOR</b> oder möglicherweise <b>SHEGOR</b> lautete, falls sich die erste unbetonte Silbe abgeschwächt hatte. Dies entspricht dem rekonstruierten Jahresnamen <span class="oldbgr">shegor</span> im Namensverzeichnis der bulgarischen Herrscher. Das Wort <b>ΕΛΕΜ</b> (<b>ELEM</b>) stimmt außerdem mit dem rekonstruierten Monatsnamen <span class="oldbgr">elem</span> in diesem Verzeichnis überein.<br/><br/>
+Die 15. Indiktion der Zeitrechnung des Oströmischen Reiches fällt in die Zeit vom Ende des Jahres 821 bis zum Beginn des Jahres 822 nach dem gregorianischen Kalender. Dadurch lässt sich das altbulgarische Jahr des Ochsen (<b>shegor</b>) recht genau datieren. Nach Alexandra Delova (siehe <a href="links/Astronomiya-na-PraBalgarite-Aleksandra-Delova.pdf">Bezüge zu anderen Kalendersystemen</a>) entspricht es dem Jahr 821 des gregorianischen Kalenders.
 <?php elseif ($lang == 'ru') : ?>
-Перевод еще не готов. Чтобы помочь перевести этот пункт, пожалуйста, свяжитесь с admin [ a ]  bgkalendar.com.  Ссылка на страницу на <a href="iztochnici.php?lang=bg#chatalarski">болгарском языке.</a>
+Чаталарская надпись высечена на каменной колонне, изготовленной по заказу болгарского правителя Омуртага. Она была обнаружена в 1905 году археологом Рафаилом Поповым во время раскопок возле села Чаталар (ныне <a href="https://osm.org/go/x1sXryc--?m=">Хан Крум</a>, недалеко от Шумена).<br/>
+Колонна и надпись на ней представляют особый интерес для изучения древнеболгарского календаря, поскольку содержат двойную датировку: по древнеболгарскому календарю (<b>SIGOR ELEM</b> или <b>SHIGOR ELEM</b>) и по летоисчислению Восточной Римской империи (15-й индикт).<br/>
+В оригинале использованы так называемые «греческие буквы»: <b>CΙΓΟΡ ΕΛΕΜ</b> (<img src="images/sigorelem.png" alt="SIGOR ELEM"/>; <b>SIGOR ELEM</b>). Поскольку в греческом алфавите нет буквы для звука «Ш», предполагается, что первоначально слово произносилось как <b>SHIGOR</b> или даже <b>SHEGOR</b>, если первый безударный слог со временем изменился. Это соответствует реконструированному названию года <span class="oldbgr">shegor</span> в Именнике болгарских правителей. Слово <b>ΕΛΕΜ</b> (<b>ELEM</b>) также полностью совпадает с реконструированным названием месяца <span class="oldbgr">elem</span> в Именнике.<br/><br/>
+Пятнадцатый индикт по летоисчислению Восточной Римской империи приходится на конец 821-го и начало 822-го года по григорианскому календарю. Это позволяет достаточно точно датировать древнеболгарский год быка (<b>shegor</b>). Согласно Александре Деловой (см. раздел <a href="links/Astronomiya-na-PraBalgarite-Aleksandra-Delova.pdf">Связь с другими календарными системами</a>), он соответствует 821 году григорианского календаря.
 <?php endif ?>
   <br/>
   <br/>
@@ -243,8 +252,10 @@ Die Übersetzung ist noch nicht fertig. Um diesen Absatz zu übersetzen, wenden 
         <?php elseif ($lang == 'en') : ?>
           A copy of the column of the Chatalar Transkript, that is kept in the <a href="https://osm.org/go/x1tlnoGYQ?m=">archeological museum in the town of Pliska</a>.
         <?php elseif ($lang == 'de') : ?>
-        <?php elseif ($lang == 'ru') : ?>
-        <?php endif ?>
+Eine Kopie der Säule mit der Tschatalar-Inschrift befindet sich im <a href="https://osm.org/go/x1tlnoGYQ?m=">Archäologischen Museum in Pliska</a>.
+<?php elseif ($lang == 'ru') : ?>
+Копия колонны с Чаталарской надписью находится в <a href="https://osm.org/go/x1tlnoGYQ?m=">Археологическом музее в Плиске</a>.
+<?php endif ?>
       </td>
    </tr>
 </table>
